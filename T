@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sígueme en mis redes</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #fafafa; }
+    h1 { color: #333; }
+    a { display: block; margin: 20px auto; width: 200px; text-decoration: none; padding: 10px; border-radius: 5px; color: white; font-weight: bold; }
+    .fb { background-color: #1877f2; }
+    .ig { background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5); }
+  </style>
+</head>
+<body>
+  <h1>Sígueme en mis redes</h1>
+  <a class="fb" href="https://www.facebook.com/share/1BbcbpQmJe/" target="_blank">Facebook</a>
+  <a class="ig" href="https://www.instagram.com/_tlachiual_?igsh=ZHZ1OHhnYTc4aWc1" target="_blank">Instagram</a>
+</body>
+</html>
